@@ -6,7 +6,7 @@ import path from 'node:path';
 export async function checkLocalLinks(root,catalog){
   const origin='http://gallery.local';
   let references=0;
-  const pages=['index.html',...catalog.map(study=>study.output+'.html')];
+  const pages=['index.html','creepy.html',...catalog.map(study=>study.output+'.html')];
   for(const page of pages){
     const html=await fs.readFile(path.join(root,page),'utf8');
     for(const match of html.matchAll(/\b(?:src|href)=["']([^"']+)["']/g)){

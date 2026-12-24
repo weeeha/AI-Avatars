@@ -49,6 +49,7 @@ const origin=`http://127.0.0.1:${port}`;
     await require('./abstract-smoke.cjs')(page,origin);
     await require('./abstract-lifecycle-smoke.cjs')(page,origin);
     await require('./shape-cast-smoke.cjs')(page,origin);
+    await require('./creepy-smoke.cjs')(page,origin);
     assert.deepEqual(errors,[]);console.log('PASS: combined character gallery and all imported checks.');
   }finally{await browser?.close();server.kill();}
 })().catch(e=>{console.error(e);process.exit(1);});

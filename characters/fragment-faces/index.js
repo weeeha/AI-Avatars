@@ -197,6 +197,7 @@ function eyeTarget({ time, character, eye, mode, status, emotion, pointer, base 
   const demoButton=root.querySelector('#fragment-demo');
   const sayInput=root.querySelector('#fragment-say');
   const voiceNote=root.querySelector('#fragment-voice-note');
+  const defaultVoiceNote=voiceNote.textContent;
   const status=root.querySelector('#fragment-status');
   const error=root.querySelector('#fragment-error');
   const reduce=matchMedia('(prefers-reduced-motion: reduce)');
@@ -277,7 +278,7 @@ function eyeTarget({ time, character, eye, mode, status, emotion, pointer, base 
     clearTimeout(finished.watchdog);
     if(mode==='speaking'){mode=finished.previousMode==='speaking'?'idle':finished.previousMode;active=mode;stateSince=time-finished.previousAge;}
     paused=reduce.matches||(finished.pauseChanged?paused:finished.previousPaused);
-    voiceNote.textContent=message||'Synthetic voice · both faces speak together';
+    voiceNote.textContent=message||defaultVoiceNote;
     sync();draw(1);save();
   }
   function stopTalking(){
