@@ -12,6 +12,12 @@ A home for interactive character and animation studies designed to read on a rou
 
 ![The AI Avatars gallery listing Open Skeleton, Fragment, Third Eye and Dot flock](docs/screenshots/gallery.webp)
 
+## Creepy AI Faces Pack
+
+Open [the pack](creepy.html) from the gallery to try Third Eye, Open Skeleton, Fragment and Oracle. The comparison view shows Fragment and Third Eye side by side. The pack uses the same studies and media as the gallery.
+
+Run `npm run pack:creepy` with Python 3.9 or newer to create `output/Creepy-AI-Faces.zip`. Extract the ZIP and open `index.html` in a WebGL browser. The export embeds the eye and statue textures so the previews work from disk. Custom speech depends on local browser voices.
+
 ## Run the gallery
 
 ```sh

@@ -13,12 +13,14 @@ export async function build({check=false}={}){
     const markup=fragment.replace(/<style>[\s\S]*?<\/style>/g,'').replace(/<script>[\s\S]*?<\/script>/g,'').trim();
     const name=path.basename(study.output);
     const script=scripts[0].replaceAll('window.openai','window.avatarState').replaceAll('openai:set_globals','avatar:set_globals');
+    const packScript=['fragment-faces','open-skeleton','oracle'].includes(study.id)
+      ? '<script src="../../assets/creepy-faces/preview.js"></script>' : '';
     const html=`<!doctype html>
 <html lang="en">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>${escape(study.title)} · AI Avatars</title><link rel="stylesheet" href="../../assets/preview.css"><link rel="stylesheet" href="${name}.css"></head>
 <body><main class="page"><nav class="page-nav" aria-label="Gallery navigation"><a href="../../index.html">← AI Avatars</a><span class="page-title">${escape(study.title)}</span></nav>
 ${markup}
-</main><script src="../../assets/preview-state.js"></script><script src="${name}.js"></script></body></html>
+</main>${packScript}<script src="../../assets/preview-state.js"></script><script src="${name}.js"></script></body></html>
 `;
     for(const [ext,content]of Object.entries({html,css:styles[0]+'\n',js:script+'\n'})){
       const target=path.join(root,study.output+'.'+ext);

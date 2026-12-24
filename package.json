@@ -6,6 +6,7 @@
   "scripts": {
     "build": "node scripts/build-previews.mjs",
     "check": "node scripts/check.mjs",
+    "pack:creepy": "python3 scripts/pack-creepy.py",
     "start": "node scripts/serve.mjs",
     "test": "node tests/smoke.cjs",
     "test:media": "node tests/media-files.mjs",

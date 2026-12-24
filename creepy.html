@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Creepy AI Faces Pack</title>
+
+<style>
+:root{font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color-scheme:dark;--foreground:#edeef2;--muted-foreground:#a9abb5;--background:#030304;--ink:#d0bafb;--border:#34313b}
+*{box-sizing:border-box}body{margin:0;color:var(--foreground);background:var(--background)}a{color:inherit}a:focus-visible{outline:3px solid var(--ink);outline-offset:4px}/* unslop-waive TYP-2 · h1 only · matches the original AI Avatars gallery title */ h1{letter-spacing:-.04em}
+main{width:min(100%,1480px);margin:auto;padding:clamp(40px,10dvh,120px) 5vw}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:16px}
+h1{font-weight:600;margin:0;line-height:1.1;font-size:clamp(28px,6vw,6rem)}
+h1 span{color:var(--ink)}
+header svg{width:clamp(54px,8vw,108px);height:auto;color:var(--ink)}
+nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,3vw,48px);margin:clamp(48px,10dvh,100px) 0}
+nav a{display:block;text-decoration:none}
+img{display:block;width:100%;height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover}
+strong{display:flex;align-items:center;justify-content:space-between;gap:8px;border-top:1px solid var(--border);padding-top:16px;margin-top:32px;font-size:clamp(16px,1.7vw,24px);font-weight:500;line-height:1.4}
+strong svg{width:1em;height:1em;flex:none;color:var(--ink)}
+nav a:is(:hover,:focus-visible) strong{border-color:var(--ink);color:var(--ink)}
+footer{color:var(--muted-foreground);font-size:16px;flex-wrap:wrap}
+footer a{padding-block:6px;color:var(--ink);text-underline-offset:4px;line-height:1.6}
+@media(max-width:780px){
+main{padding:40px 20px}
+nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 20px;margin:48px 0}
+strong{margin-top:16px;padding-top:12px}footer{font-size:14px}
+}
+@media(max-width:360px){header svg,strong svg{display:none}}
+</style></head>
+<body>
+<main>
+<header><h1>Creepy AI Faces <span>Pack</span></h1>
+<svg aria-hidden="true" viewBox="0 0 100 68" fill="none" stroke="currentColor" stroke-width="3">
+<defs><g id="eye"><path d="M-22 0Q0 -26 22 0Q0 26 -22 0Z"/><circle r="8" fill="currentColor" stroke="none"/><circle cx="2" cy="-3" r="2.5" fill="var(--background)" stroke="none"/></g><g id="open" stroke="currentColor" fill="none" stroke-width="1.6"><path d="M4 12h16m-7-7 7 7-7 7"/></g></defs>
+<use href="#eye" x="50" y="16"/><use href="#eye" x="24" y="47"/><use href="#eye" x="76" y="47"/></svg>
+</header>
+<nav aria-label="Choose a face">
+<a href="characters/fragment-faces/index.html?pack=creepy-faces&amp;face=third-eye"><img src="assets/creepy-faces/third-eye.png" alt="Three eyes and lips suspended in darkness"><strong>Third Eye<svg aria-hidden="true" viewBox="0 0 24 24"><use href="#open"/></svg></strong></a>
+<a href="characters/open-skeleton/preview.html?pack=creepy-faces"><img src="characters/open-skeleton/concepts/round-face.png" alt="Ivory mechanical skull with human eyes"><strong>Open Skeleton<svg aria-hidden="true" viewBox="0 0 24 24"><use href="#open"/></svg></strong></a>
+<a href="characters/fragment-faces/index.html?pack=creepy-faces&amp;face=fragment"><img src="assets/creepy-faces/fragment.png" alt="A face split into three windows"><strong>Fragment<svg aria-hidden="true" viewBox="0 0 24 24"><use href="#open"/></svg></strong></a>
+<a href="characters/oracle/index.html?pack=creepy-faces"><img src="assets/creepy-faces/oracle.png" alt="A white statue with stars in its eyes"><strong>Oracle<svg aria-hidden="true" viewBox="0 0 24 24"><use href="#open"/></svg></strong></a>
+</nav>
+<footer><span>Choose a face to try its expressions.</span><a href="characters/fragment-faces/index.html?pack=creepy-faces">Compare Fragment and Third Eye</a></footer>
+</main></body></html>
